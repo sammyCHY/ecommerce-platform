@@ -1,6 +1,6 @@
 # E-commerce Platform Learning Repository
 
-This repository is a learning scaffold with workflow and documentation files for a planned web application. Frontend and API source implementations are not currently published here.
+This repository groups documentation and workflow material for a web application with separate frontend and API areas.
 
 ## Repository guide
 
